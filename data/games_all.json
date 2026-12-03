@@ -90909,5 +90909,26 @@
   "final_away": 103,
   "overtime": false,
   "num_ot": 0
+ },
+ {
+  "game_id": "ls24_371163",
+  "date": "03.12.2026",
+  "season": "2026-27",
+  "stage": "regular",
+  "home_team": "LA Clippers",
+  "away_team": "Minnesota Timb.",
+  "q1_home": 36,
+  "q1_away": 19,
+  "q2_home": 37,
+  "q2_away": 31,
+  "q3_home": 26,
+  "q3_away": 42,
+  "q4_home": 23,
+  "q4_away": 32,
+  "ot_periods": [],
+  "final_home": 122,
+  "final_away": 124,
+  "overtime": false,
+  "num_ot": 0
  }
 ]
