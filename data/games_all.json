@@ -91901,5 +91901,52 @@
   "final_away": 115,
   "overtime": false,
   "num_ot": 0
+ },
+ {
+  "game_id": "ls24_371182",
+  "date": "14.12.2026",
+  "season": "2026-27",
+  "stage": "regular",
+  "home_team": "Sacramento Kings",
+  "away_team": "New Orleans Pelicans",
+  "q1_home": 27,
+  "q1_away": 27,
+  "q2_home": 27,
+  "q2_away": 41,
+  "q3_home": 24,
+  "q3_away": 24,
+  "q4_home": 32,
+  "q4_away": 30,
+  "ot_periods": [],
+  "final_home": 110,
+  "final_away": 122,
+  "overtime": false,
+  "num_ot": 0
+ },
+ {
+  "game_id": "ls24_371181",
+  "date": "14.12.2026",
+  "season": "2026-27",
+  "stage": "regular",
+  "home_team": "San Antonio Spurs",
+  "away_team": "LA Clippers",
+  "q1_home": 15,
+  "q1_away": 36,
+  "q2_home": 29,
+  "q2_away": 26,
+  "q3_home": 26,
+  "q3_away": 15,
+  "q4_home": 27,
+  "q4_away": 20,
+  "ot_periods": [
+   [
+    14,
+    9
+   ]
+  ],
+  "final_home": 111,
+  "final_away": 106,
+  "overtime": true,
+  "num_ot": 1
  }
 ]
