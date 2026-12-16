@@ -92200,5 +92200,26 @@
   "final_away": 117,
   "overtime": false,
   "num_ot": 0
+ },
+ {
+  "game_id": "ls24_371195",
+  "date": "16.12.2026",
+  "season": "2026-27",
+  "stage": "regular",
+  "home_team": "Portland Trail Blazers",
+  "away_team": "Denver Nuggets",
+  "q1_home": 26,
+  "q1_away": 24,
+  "q2_home": 19,
+  "q2_away": 32,
+  "q3_home": 28,
+  "q3_away": 34,
+  "q4_home": 38,
+  "q4_away": 30,
+  "ot_periods": [],
+  "final_home": 111,
+  "final_away": 120,
+  "overtime": false,
+  "num_ot": 0
  }
 ]
